@@ -1,0 +1,23 @@
+[
+  {
+    "student_id": 101,
+    "subject": "Math",
+    "homework": "Complete Chapter 5 Exercises",
+    "due_date": "2026-07-01",
+    "status": "Pending"
+  },
+  {
+    "student_id": 101,
+    "subject": "Science",
+    "homework": "Prepare Solar System Project",
+    "due_date": "2026-07-03",
+    "status": "Pending"
+  },
+  {
+    "student_id": 102,
+    "subject": "English",
+    "homework": "Essay on Climate Change",
+    "due_date": "2026-07-02",
+    "status": "Completed"
+  }
+]

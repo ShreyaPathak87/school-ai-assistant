@@ -1,0 +1,20 @@
+[
+  {
+    "student_id": 101,
+    "name": "Shreya",
+    "attendance_percentage": 92,
+    "classes_missed": 5
+  },
+  {
+    "student_id": 102,
+    "name": "Sakshi",
+    "attendance_percentage": 85,
+    "classes_missed": 10
+  },
+  {
+    "student_id": 103,
+    "name": "Swara",
+    "attendance_percentage": 90,
+    "classes_missed": 8
+  }
+]

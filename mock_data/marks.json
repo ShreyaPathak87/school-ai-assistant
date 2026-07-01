@@ -1,0 +1,23 @@
+[
+  {
+    "student_id": 101,
+    "Math": 95,
+    "Science": 90,
+    "English": 88,
+    "History": 72
+  },
+  {
+    "student_id": 102,
+    "Math": 80,
+    "Science": 76,
+    "English": 91,
+    "History": 85
+  },
+  {
+    "student_id": 103,
+    "Math": 88,
+    "Science": 78,
+    "English": 99,
+    "History": 85
+  }
+]

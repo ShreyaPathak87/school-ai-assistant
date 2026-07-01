@@ -1,0 +1,17 @@
+[
+  {
+    "student_id": 101,
+    "Monday": [
+      "Math",
+      "Science",
+      "English",
+      "Computer"
+    ],
+    "Tuesday": [
+      "History",
+      "Math",
+      "Science",
+      "Sports"
+    ]
+  }
+]
