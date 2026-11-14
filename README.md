@@ -108,7 +108,7 @@ school-ai-assistant/
 ## Clone Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone <[your-github-repository-url](https://github.com/ShreyaPathak87/school-ai-assistant)>
 ```
 
 ```
